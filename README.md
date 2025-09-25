@@ -6,7 +6,12 @@ This project is a simple AI-based query system for multiple medical datasets. It
 
 ## **Project Structure**
 
-
+1.	Project_Data (folder containing CSV files)
+ 1.1. heart.csv
+ 1.2. diabetes.csv
+ 1.3. The_Cancer_data_1500_V2.csv
+2.	multi_tool_ai_agent.py (main Python script with the agent code)
+3.	README.md (instructions and project description)
 ---
 
 > SQLite databases (`.db`) are automatically created from CSVs when running the code.
